@@ -29,7 +29,7 @@ class BruteForce:
         self.get_times()
 
     def number_routes(self):
-        """Returns the number of possible routes assuming home is fixfedkjk"""
+        """Returns the number of possible routes assuming home is fixfedkjjjk"""
         count = 1
 
         for i in range(1, self.n):
